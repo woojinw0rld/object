@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "G5p7Ig30aAc=",
+  "success": true,
+  "projectFilePath": "D:\\01_school\\09_object\\1 - FirstVS2019-첫시간따라하기-Incremental Build\\FirstSimple -6 invalidate - 3 .NET invalidate()  부분 무효화\\FirstSimple.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\user\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\3.1.0\\microsoft.windowsdesktop.app.ref.3.1.0.nupkg.sha512",
+    "C:\\Users\\user\\.nuget\\packages\\microsoft.netcore.app.ref\\3.1.0\\microsoft.netcore.app.ref.3.1.0.nupkg.sha512",
+    "C:\\Users\\user\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\3.1.10\\microsoft.aspnetcore.app.ref.3.1.10.nupkg.sha512",
+    "C:\\Users\\user\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}
