@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.36530.23
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "랜덤점찍기-폼,파일입출력", "랜덤점찍기-폼,파일입출력\랜덤점찍기-폼,파일입출력.csproj", "{31BEB4E9-1731-4A6A-9A17-468EF3EDF1EC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{31BEB4E9-1731-4A6A-9A17-468EF3EDF1EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{31BEB4E9-1731-4A6A-9A17-468EF3EDF1EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{31BEB4E9-1731-4A6A-9A17-468EF3EDF1EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{31BEB4E9-1731-4A6A-9A17-468EF3EDF1EC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FAE90E8E-7FC0-441B-ADA7-D3FB04B8575D}
+	EndGlobalSection
+EndGlobal

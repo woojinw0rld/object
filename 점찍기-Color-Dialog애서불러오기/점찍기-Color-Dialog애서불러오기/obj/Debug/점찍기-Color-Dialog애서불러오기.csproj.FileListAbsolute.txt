@@ -1,0 +1,11 @@
+E:\객프\중간고사 대비\점찍기-Color-Dialog애서불러오기\점찍기-Color-Dialog애서불러오기\bin\Debug\점찍기-Color-Dialog애서불러오기.exe.config
+E:\객프\중간고사 대비\점찍기-Color-Dialog애서불러오기\점찍기-Color-Dialog애서불러오기\bin\Debug\점찍기-Color-Dialog애서불러오기.exe
+E:\객프\중간고사 대비\점찍기-Color-Dialog애서불러오기\점찍기-Color-Dialog애서불러오기\bin\Debug\점찍기-Color-Dialog애서불러오기.pdb
+E:\객프\중간고사 대비\점찍기-Color-Dialog애서불러오기\점찍기-Color-Dialog애서불러오기\obj\Debug\점찍기-Color-Dialog애서불러오기.csprojAssemblyReference.cache
+E:\객프\중간고사 대비\점찍기-Color-Dialog애서불러오기\점찍기-Color-Dialog애서불러오기\obj\Debug\점찍기_Color_Dialog애서불러오기.Form1.resources
+E:\객프\중간고사 대비\점찍기-Color-Dialog애서불러오기\점찍기-Color-Dialog애서불러오기\obj\Debug\점찍기_Color_Dialog애서불러오기.Properties.Resources.resources
+E:\객프\중간고사 대비\점찍기-Color-Dialog애서불러오기\점찍기-Color-Dialog애서불러오기\obj\Debug\점찍기-Color-Dialog애서불러오기.csproj.GenerateResource.cache
+E:\객프\중간고사 대비\점찍기-Color-Dialog애서불러오기\점찍기-Color-Dialog애서불러오기\obj\Debug\점찍기-Color-Dialog애서불러오기.csproj.CoreCompileInputs.cache
+E:\객프\중간고사 대비\점찍기-Color-Dialog애서불러오기\점찍기-Color-Dialog애서불러오기\obj\Debug\점찍기-Color-Dialog애서불러오기.exe
+E:\객프\중간고사 대비\점찍기-Color-Dialog애서불러오기\점찍기-Color-Dialog애서불러오기\obj\Debug\점찍기-Color-Dialog애서불러오기.pdb
+E:\객프\중간고사 대비\점찍기-Color-Dialog애서불러오기\점찍기-Color-Dialog애서불러오기\obj\Debug\점찍기_Color_Dialog애서불러오기.Form2.resources

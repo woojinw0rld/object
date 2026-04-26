@@ -1,0 +1,48 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\\uAC1D\uD504\\\uC911\uAC04\uACE0\uC0AC \uB300\uBE44\\0-\uB79C\uB364\uC810\uCC0D\uAE30-\uD3FC,\uD30C\uC77C\uC785\uCD9C\uB825\\\uB79C\uB364\uC810\uCC0D\uAE30-\uD3FC,\uD30C\uC77C\uC785\uCD9C\uB825\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{31BEB4E9-1731-4A6A-9A17-468EF3EDF1EC}|\uB79C\uB364\uC810\uCC0D\uAE30-\uD3FC,\uD30C\uC77C\uC785\uCD9C\uB825\\\uB79C\uB364\uC810\uCC0D\uAE30-\uD3FC,\uD30C\uC77C\uC785\uCD9C\uB825.csproj|e:\\\uAC1D\uD504\\\uC911\uAC04\uACE0\uC0AC \uB300\uBE44\\0-\uB79C\uB364\uC810\uCC0D\uAE30-\uD3FC,\uD30C\uC77C\uC785\uCD9C\uB825\\\uB79C\uB364\uC810\uCC0D\uAE30-\uD3FC,\uD30C\uC77C\uC785\uCD9C\uB825\\\uB79C\uB364\uC810\uCC0D\uAE30-\uD3FC,\uD30C\uC77C\uC785\uCD9C\uB825\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{31BEB4E9-1731-4A6A-9A17-468EF3EDF1EC}|\uB79C\uB364\uC810\uCC0D\uAE30-\uD3FC,\uD30C\uC77C\uC785\uCD9C\uB825\\\uB79C\uB364\uC810\uCC0D\uAE30-\uD3FC,\uD30C\uC77C\uC785\uCD9C\uB825.csproj|solutionrelative:\uB79C\uB364\uC810\uCC0D\uAE30-\uD3FC,\uD30C\uC77C\uC785\uCD9C\uB825\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [\uB514\uC790\uC778]",
+              "DocumentMoniker": "E:\\\uAC1D\uD504\\\uC911\uAC04\uACE0\uC0AC \uB300\uBE44\\0-\uB79C\uB364\uC810\uCC0D\uAE30-\uD3FC,\uD30C\uC77C\uC785\uCD9C\uB825\\\uB79C\uB364\uC810\uCC0D\uAE30-\uD3FC,\uD30C\uC77C\uC785\uCD9C\uB825\\\uB79C\uB364\uC810\uCC0D\uAE30-\uD3FC,\uD30C\uC77C\uC785\uCD9C\uB825\\Form1.cs",
+              "RelativeDocumentMoniker": "\uB79C\uB364\uC810\uCC0D\uAE30-\uD3FC,\uD30C\uC77C\uC785\uCD9C\uB825\\Form1.cs",
+              "ToolTip": "E:\\\uAC1D\uD504\\\uC911\uAC04\uACE0\uC0AC \uB300\uBE44\\0-\uB79C\uB364\uC810\uCC0D\uAE30-\uD3FC,\uD30C\uC77C\uC785\uCD9C\uB825\\\uB79C\uB364\uC810\uCC0D\uAE30-\uD3FC,\uD30C\uC77C\uC785\uCD9C\uB825\\\uB79C\uB364\uC810\uCC0D\uAE30-\uD3FC,\uD30C\uC77C\uC785\uCD9C\uB825\\Form1.cs [\uB514\uC790\uC778]",
+              "RelativeToolTip": "\uB79C\uB364\uC810\uCC0D\uAE30-\uD3FC,\uD30C\uC77C\uC785\uCD9C\uB825\\Form1.cs [\uB514\uC790\uC778]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T10:23:53.253Z",
+              "EditorCaption": " [\uB514\uC790\uC778]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

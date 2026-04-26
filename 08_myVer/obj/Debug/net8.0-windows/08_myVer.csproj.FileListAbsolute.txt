@@ -1,0 +1,17 @@
+D:\01_school\09_object\08_myVer\bin\Debug\net8.0-windows\08_myVer.exe
+D:\01_school\09_object\08_myVer\bin\Debug\net8.0-windows\08_myVer.deps.json
+D:\01_school\09_object\08_myVer\bin\Debug\net8.0-windows\08_myVer.runtimeconfig.json
+D:\01_school\09_object\08_myVer\bin\Debug\net8.0-windows\08_myVer.dll
+D:\01_school\09_object\08_myVer\bin\Debug\net8.0-windows\08_myVer.pdb
+D:\01_school\09_object\08_myVer\obj\Debug\net8.0-windows\_08_myVer.Form1.resources
+D:\01_school\09_object\08_myVer\obj\Debug\net8.0-windows\08_myVer.csproj.GenerateResource.cache
+D:\01_school\09_object\08_myVer\obj\Debug\net8.0-windows\08_myVer.GeneratedMSBuildEditorConfig.editorconfig
+D:\01_school\09_object\08_myVer\obj\Debug\net8.0-windows\08_myVer.AssemblyInfoInputs.cache
+D:\01_school\09_object\08_myVer\obj\Debug\net8.0-windows\08_myVer.AssemblyInfo.cs
+D:\01_school\09_object\08_myVer\obj\Debug\net8.0-windows\08_myVer.csproj.CoreCompileInputs.cache
+D:\01_school\09_object\08_myVer\obj\Debug\net8.0-windows\08_myVer.sourcelink.json
+D:\01_school\09_object\08_myVer\obj\Debug\net8.0-windows\08_myVer.dll
+D:\01_school\09_object\08_myVer\obj\Debug\net8.0-windows\refint\08_myVer.dll
+D:\01_school\09_object\08_myVer\obj\Debug\net8.0-windows\08_myVer.pdb
+D:\01_school\09_object\08_myVer\obj\Debug\net8.0-windows\08_myVer.genruntimeconfig.cache
+D:\01_school\09_object\08_myVer\obj\Debug\net8.0-windows\ref\08_myVer.dll

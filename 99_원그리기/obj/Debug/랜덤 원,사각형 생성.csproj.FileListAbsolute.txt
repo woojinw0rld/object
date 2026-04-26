@@ -1,0 +1,10 @@
+D:\01_school\09_object\99_원그리기\bin\Debug\랜덤 원,사각형 생성.exe.config
+D:\01_school\09_object\99_원그리기\bin\Debug\랜덤 원,사각형 생성.exe
+D:\01_school\09_object\99_원그리기\bin\Debug\랜덤 원,사각형 생성.pdb
+D:\01_school\09_object\99_원그리기\obj\Debug\랜덤 원,사각형 생성.csproj.AssemblyReference.cache
+D:\01_school\09_object\99_원그리기\obj\Debug\랜덤_원_사각형_생성.Form1.resources
+D:\01_school\09_object\99_원그리기\obj\Debug\랜덤_원_사각형_생성.Properties.Resources.resources
+D:\01_school\09_object\99_원그리기\obj\Debug\랜덤 원,사각형 생성.csproj.GenerateResource.cache
+D:\01_school\09_object\99_원그리기\obj\Debug\랜덤 원,사각형 생성.csproj.CoreCompileInputs.cache
+D:\01_school\09_object\99_원그리기\obj\Debug\랜덤 원,사각형 생성.exe
+D:\01_school\09_object\99_원그리기\obj\Debug\랜덤 원,사각형 생성.pdb
